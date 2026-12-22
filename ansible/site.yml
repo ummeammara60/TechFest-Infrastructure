@@ -1,0 +1,6 @@
+---
+- name: Configure Tech Fest web servers
+  hosts: webservers
+  become: yes
+  roles:
+    - webserver

@@ -1,0 +1,28 @@
+---
+- name: Update package cache
+  become: true
+  apt:
+    update_cache: yes
+    cache_valid_time: 3600
+
+- name: Install Nginx web server
+  become: true
+  apt:
+    name: nginx
+    state: present
+
+- name: Copy Tech Fest website
+  become: true
+  template:
+    src: index.html.j2
+    dest: /var/www/html/index.html
+    owner: www-data
+    group: www-data
+    mode: '0644'
+
+- name: Start and enable Nginx
+  become: true
+  service:
+    name: nginx
+    state: started
+    enabled: yes

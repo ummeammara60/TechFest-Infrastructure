@@ -1,0 +1,25 @@
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+crash.log
+override.tf
+override.tf.json
+
+# Private SSH keys
+lab15_key
+*.pem
+*.key
+
+# AWS credentials
+.aws/
+aws_credentials
+
+# Python
+__pycache__/
+*.pyc
+
+# Temporary files
+*.log
+.DS_Store
