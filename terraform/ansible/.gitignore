@@ -1,0 +1,20 @@
+# Terraform
+*.tfstate
+*.tfstate.*
+.terraform/
+.terraform.lock.hcl
+crash.log
+override.tf
+override.tf.json
+
+# Private SSH keys
+*.pem
+*.key
+lab11_key
+
+# Ansible
+*.retry
+
+# Sensitive files
+.env
+*.secret
